@@ -1,0 +1,6 @@
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\bin\Debug\Set6.exe.config
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\bin\Debug\Set6.exe
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\bin\Debug\Set6.pdb
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\obj\Debug\Set6.csprojResolveAssemblyReference.cache
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\obj\Debug\Set6.exe
+c:\users\acer\documents\visual studio 2012\Projects\Set6\Set6\obj\Debug\Set6.pdb
